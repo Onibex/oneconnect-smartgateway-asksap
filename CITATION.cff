@@ -1,0 +1,24 @@
+# NOTE: 'license:' is intentionally omitted — PolyForm Strict/Free Trial are not in
+# the SPDX License List; 'license-url' is the CFF field for that case.
+# Validate:  pipx run cffconvert --validate
+cff-version: 1.2.0
+message: "If you reference this project, please cite it as below."
+title: "Onibex OneConnect — Ask SAP"
+abstract: >-
+  A Kafka producer for SAP (AskSAP) that streams SAP data into Apache Kafka.
+type: software
+authors:
+  - name: "Onibex, LLC"
+    website: "https://onibex.com"
+license-url: "https://polyformproject.org/licenses/strict/1.0.0"
+version: "1.1.0"
+date-released: "2026-11-09"
+url: "https://onibex.com"
+repository-code: "https://github.com/onibex/oneconnect-asksap"
+keywords:
+  - kafka
+  - apache-kafka
+  - producer
+  - sap
+  - spring-boot
+  - java
